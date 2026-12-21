@@ -14,16 +14,16 @@ export default function CreativesTabs({ posts, photos }: { posts: BlogPost[]; ph
   return (
     <>
       <div className="creatives-tabs" role="tablist" aria-label="Creatives sections">
-        <button role="tab" aria-selected={tab === "posts"} className={tab === "posts" ? "active" : ""} onClick={() => setTab("posts")}>
-          Posts
+        <button id="creatives-general-tab" role="tab" aria-controls="creatives-general-panel" aria-selected={tab === "posts"} className={tab === "posts" ? "active" : ""} onClick={() => setTab("posts")}>
+          General
         </button>
-        <button role="tab" aria-selected={tab === "photos"} className={tab === "photos" ? "active" : ""} onClick={() => setTab("photos")}>
+        <button id="creatives-photos-tab" role="tab" aria-controls="creatives-photos-panel" aria-selected={tab === "photos"} className={tab === "photos" ? "active" : ""} onClick={() => setTab("photos")}>
           Photos
         </button>
       </div>
 
       {tab === "posts" && (
-        <div className="blog-post-list">
+        <div id="creatives-general-panel" role="tabpanel" aria-labelledby="creatives-general-tab" className="blog-post-list">
           {posts.map((post, index) => (
             <article className="blog-post-card" key={post.slug}>
               <span className="blog-post-number">{String(index + 1).padStart(2, "0")}</span>
@@ -39,7 +39,7 @@ export default function CreativesTabs({ posts, photos }: { posts: BlogPost[]; ph
       )}
 
       {tab === "photos" && (
-        <>
+        <div id="creatives-photos-panel" role="tabpanel" aria-labelledby="creatives-photos-tab">
           <div className="photo-grid">
             {photos.map((photo) => (
               <a
@@ -59,7 +59,7 @@ export default function CreativesTabs({ posts, photos }: { posts: BlogPost[]; ph
           <a className="text-link photo-album-link" href={PHOTOS_ALBUM_URL} target="_blank" rel="noreferrer">
             View full album on Google Photos <ArrowUpRight size={16} />
           </a>
-        </>
+        </div>
       )}
     </>
   );

@@ -297,7 +297,7 @@ export default function Home() {
             <a href="https://github.com/clicksuku/SundarkpCode" target="_blank" rel="noreferrer"><Github size={15} /> GitHub repository</a>
             <a href="https://www.linkedin.com/in/sundarkp/" target="_blank" rel="noreferrer"><Linkedin size={15} /> LinkedIn</a>
             <a href="https://www.credly.com/users/sundarkp" target="_blank" rel="noreferrer"><Award size={15} /> Certificates</a>
-            <a href="https://sundarkp.substack.com/" target="_blank" rel="noreferrer"><ArrowUpRight size={15} /> Blog</a>
+            <a href="https://sundarkp.substack.com/" target="_blank" rel="noreferrer"><ArrowUpRight size={15} /> Technical Posts</a>
           </div>
           <p className="hero-kicker">Hello, I&apos;m</p>
           <h1 id="intro-title">Sundara<br /><span>Kumar.</span></h1>
@@ -399,7 +399,7 @@ export default function Home() {
           <div className="contact-socials">
             <a href="https://github.com/clicksuku/SundarkpCode" target="_blank" rel="noreferrer"><Github size={16} /> GitHub repository</a>
             <a href="https://www.linkedin.com/in/sundarkp/" target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn</a>
-            <a href="https://sundarkp.substack.com/" target="_blank" rel="noreferrer"><ArrowUpRight size={16} /> Blog</a>
+            <a href="https://sundarkp.substack.com/" target="_blank" rel="noreferrer"><ArrowUpRight size={16} /> Technical Posts</a>
             <a href="/creatives"><ArrowUpRight size={16} /> Creatives</a>
             <a href="https://linktr.ee/sundarkp" target="_blank" rel="noreferrer"><ArrowUpRight size={16} /> Linktree</a>
           </div>

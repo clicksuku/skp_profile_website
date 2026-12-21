@@ -8,8 +8,10 @@ export default function SiteNavigation() {
         <nav className="mobile-nav" aria-label="Mobile navigation">
           <a href="/#about">About</a>
           <a href="/#experience">Work</a>
-          <a href="/blog">Blog</a>
-          <a href="/creatives">Creatives</a>
+          <div className="mobile-nav-group">
+            <a href="/creatives">Creatives</a>
+            <a className="mobile-nav-subitem" href="/blog">Technical Posts</a>
+          </div>
           <a href="/#contact">Contact</a>
         </nav>
       </header>
@@ -23,8 +25,8 @@ export default function SiteNavigation() {
             <a href="/#experience"><span>02</span> Experiences</a>
             <a href="/#projects"><span>03</span> Projects</a>
             <a href="/#certificates"><span>04</span> Certificates</a>
-            <a href="/blog"><span>05</span> Blog</a>
-            <a href="/creatives"><span>06</span> Creatives</a>
+            <a href="/creatives"><span>05</span> Creatives</a>
+            <a className="nav-subitem" href="/blog">Technical Posts</a>
             <a href="/#contact"><span>07</span> Contact</a>
           </nav>
         </div>

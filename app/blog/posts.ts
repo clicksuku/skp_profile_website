@@ -13,9 +13,9 @@ export type BlogPost = {
   content: string;
 };
 
-// Slugs of posts that read as personal/creative writing (film, travel, poetry)
-// rather than tech/professional posts — these are shown on the Creatives page instead of Blog.
+// Slugs of posts that belong on the Creatives page instead of Technical Posts.
 const CREATIVE_SLUGS = new Set([
+  "grief",
   "anandfilm-hrishikesh-mukherjee-ikiru",
   "2d4",
   "paradise-unexplored-shillong-cherapunjee-lush-green-and-rain",

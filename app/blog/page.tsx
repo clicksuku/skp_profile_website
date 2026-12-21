@@ -15,7 +15,7 @@ export default async function BlogPage() {
         <div className="blog-heading">
           <div>
             <p className="eyebrow"><span className="section-index">05</span> Writing &amp; ideas</p>
-            <h1>Blog<span>.</span></h1>
+            <h1>Technical Posts<span>.</span></h1>
           </div>
           <a className="text-link" href="https://sundarkp.substack.com/" target="_blank" rel="noreferrer">
             Open on Substack <ArrowUpRight size={16} />
