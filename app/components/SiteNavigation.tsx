@@ -10,9 +10,9 @@ export default function SiteNavigation() {
           <a href="/#experience">Work</a>
           <div className="mobile-nav-group">
             <a href="/creatives">Creatives</a>
+            <a className="mobile-nav-subitem" href="/blog">Technical Posts</a>
             <a className="mobile-nav-subitem" href="/creatives?section=general">General</a>
             <a className="mobile-nav-subitem" href="/creatives?section=photos">Photos</a>
-            <a className="mobile-nav-subitem" href="/blog">Technical Posts</a>
           </div>
           <a href="/#contact">Contact</a>
         </nav>
@@ -29,9 +29,9 @@ export default function SiteNavigation() {
             <a href="/#certificates"><span>04</span> Certificates</a>
             <div className="nav-group">
               <a href="/creatives"><span>05</span> Creatives</a>
+              <a className="nav-subitem" href="/blog">Technical Posts</a>
               <a className="nav-subitem" href="/creatives?section=general">General</a>
               <a className="nav-subitem" href="/creatives?section=photos">Photos</a>
-              <a className="nav-subitem" href="/blog">Technical Posts</a>
             </div>
             <a href="/#contact"><span>07</span> Contact</a>
           </nav>
