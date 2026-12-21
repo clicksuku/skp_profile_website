@@ -6,7 +6,8 @@ import CreativesTabs from "./CreativesTabs";
 
 export const revalidate = 3600;
 
-export default async function CreativesPage() {
+export default async function CreativesPage({ searchParams }: { searchParams: Promise<{ section?: string }> }) {
+  const { section } = await searchParams;
   const posts = await getCreativePosts();
 
   return (
@@ -22,7 +23,7 @@ export default async function CreativesPage() {
             Open on Substack <ArrowUpRight size={16} />
           </a>
         </div>
-        <CreativesTabs posts={posts} photos={photos} />
+        <CreativesTabs posts={posts} photos={photos} initialTab={section === "photos" ? "photos" : "posts"} />
       </div>
     </main>
   );

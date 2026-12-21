@@ -8,8 +8,8 @@ import type { Photo } from "./photos";
 
 const PHOTOS_ALBUM_URL = "https://photos.app.goo.gl/1uCmFaHnxjMbwU9E6";
 
-export default function CreativesTabs({ posts, photos }: { posts: BlogPost[]; photos: Photo[] }) {
-  const [tab, setTab] = useState<"posts" | "photos">("posts");
+export default function CreativesTabs({ posts, photos, initialTab = "posts" }: { posts: BlogPost[]; photos: Photo[]; initialTab?: "posts" | "photos" }) {
+  const [tab, setTab] = useState<"posts" | "photos">(initialTab);
 
   return (
     <>
