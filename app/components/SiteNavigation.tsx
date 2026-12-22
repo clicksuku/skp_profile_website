@@ -20,20 +20,26 @@ export default function SiteNavigation() {
 
       <aside className="side-rail" aria-label="Primary navigation">
         <div className="rail-top">
-          <a className="monogram" href="/#top" aria-label="Sundara Kumar home">SK</a>
-          <span className="rail-line" />
-          <nav>
+          <a className="rail-brand" href="/#top" aria-label="Sundara Kumar home">
+            <span className="monogram">SK</span>
+            <span className="brand-copy"><strong>Sundara Kumar</strong><small>Portfolio</small></span>
+          </a>
+          <span className="rail-line" aria-hidden="true" />
+          <nav aria-label="Sections">
+            <span className="rail-label">Explore</span>
             <a href="/#about"><span>01</span> About</a>
             <a href="/#experience"><span>02</span> Experiences</a>
             <a href="/#projects"><span>03</span> Projects</a>
             <a href="/#certificates"><span>04</span> Certificates</a>
             <div className="nav-group">
               <a href="/creatives"><span>05</span> Creatives</a>
-              <a className="nav-subitem" href="/blog">Technical Posts</a>
-              <a className="nav-subitem" href="/creatives?section=general">General</a>
-              <a className="nav-subitem" href="/creatives?section=photos">Photos</a>
+              <div className="nav-subgroup" aria-label="Creative categories">
+                <a className="nav-subitem" href="/blog">Technical Posts</a>
+                <a className="nav-subitem" href="/creatives?section=general">General</a>
+                <a className="nav-subitem" href="/creatives?section=photos">Photos</a>
+              </div>
             </div>
-            <a href="/#contact"><span>07</span> Contact</a>
+            <a href="/#contact"><span>06</span> Contact</a>
           </nav>
         </div>
         <div className="rail-bottom">
