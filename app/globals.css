@@ -122,6 +122,9 @@ footer { border-top: 1px solid var(--line); padding: 27px 0 38px; display: flex;
 .photo-card:hover .photo-card-caption { opacity: 1; }
 .photo-album-link { max-width: 1200px; margin: 0 auto; display: flex; }
 .blog-post-list { max-width: 1200px; margin: 0 auto; border-top: 1px solid var(--line); }
+.feed-empty-state { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin: 0; padding: 28px 4px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+.feed-empty-state a { display: inline-flex; align-items: center; gap: 5px; color: var(--teal); }
+.feed-empty-state a:hover { text-decoration: underline; }
 .blog-post-card { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 22px; padding: 30px 4px; border-bottom: 1px solid var(--line); }
 .blog-post-number { color: var(--orange); font: 11px 'DM Mono', monospace; padding-top: 4px; }
 .blog-post-copy time, .blog-article-date { color: var(--teal); font: 10px 'DM Mono', monospace; text-transform: uppercase; }

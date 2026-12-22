@@ -22,7 +22,7 @@ export default async function BlogPage() {
           </a>
         </div>
         <div className="blog-post-list">
-          {posts.map((post, index) => (
+          {posts.length > 0 ? posts.map((post, index) => (
             <article className="blog-post-card" key={post.slug}>
               <span className="blog-post-number">{String(index + 1).padStart(2, "0")}</span>
               <div className="blog-post-copy">
@@ -32,7 +32,9 @@ export default async function BlogPage() {
                 <Link className="blog-read-link" href={`/blog/${post.slug}`}>Read article <ArrowUpRight size={14} /></Link>
               </div>
             </article>
-          ))}
+          )) : (
+            <p className="feed-empty-state">Posts are temporarily unavailable. <a href="https://sundarkp.substack.com/" target="_blank" rel="noreferrer">Visit Substack <ArrowUpRight size={14} /></a></p>
+          )}
         </div>
       </div>
     </main>
