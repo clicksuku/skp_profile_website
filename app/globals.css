@@ -64,9 +64,10 @@ h1 span { color: var(--teal); }
 .timeline-heading svg { color: var(--teal); flex: none; }
 .company { color: var(--orange) !important; font: 11px 'DM Mono', monospace !important; margin: 8px 0 15px !important; }
 .timeline-body > p:not(.company), .project-body p { color: var(--muted); font-size: 13px; line-height: 1.75; max-width: 620px; margin: 0; }
+.experience-resources { display: flex; flex-wrap: wrap; gap: 12px; margin: -34px 0 34px; }
 .tag-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 19px; }
 .tag { color: var(--teal); background: rgba(100,255,218,.08); padding: 6px 9px; font: 9px 'DM Mono', monospace; }
-.outline-link { margin-top: 34px; border: 1px solid var(--teal); padding: 13px 16px; }
+.outline-link { border: 1px solid var(--teal); padding: 13px 16px; }
 .outline-link:hover { background: rgba(100,255,218,.08); gap: 10px; }
 .projects-section { padding-bottom: 145px; }
 .project-list { border-top: 1px solid var(--line); }
@@ -99,7 +100,6 @@ h1 span { color: var(--teal); }
 .contact-socials { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 34px; }
 .contact-socials a { color: var(--muted); font: 11px 'DM Mono', monospace; display: inline-flex; align-items: center; gap: 7px; }
 .contact-socials a:hover { color: var(--teal); }
-.cover-letter-link { display: flex; margin-top: 28px; color: var(--muted); }
 footer { border-top: 1px solid var(--line); padding: 27px 0 38px; display: flex; justify-content: space-between; color: #668687; font: 9px 'DM Mono', monospace; letter-spacing: .4px; }
 .blog-page { min-height: 100vh; }
 .blog-content { margin-left: 244px; padding: 70px 56px 48px; }

@@ -305,6 +305,10 @@ export default function Home() {
 
         <section className="content-section" id="experience">
           <SectionHeading index="02">Experiences</SectionHeading>
+          <div className="experience-resources">
+            <a className="outline-link" href="/resume.pdf" target="_blank" rel="noreferrer">View full résumé <Download size={16} /></a>
+            <a className="outline-link" href="/cover-letter.pdf" target="_blank" rel="noreferrer">View Cover Letter <ArrowUpRight size={16} /></a>
+          </div>
           <div className="timeline">
             {experience.map((item) => (
               <article className="timeline-item" key={`${item.company}-${item.role}`}>
@@ -318,7 +322,6 @@ export default function Home() {
               </article>
             ))}
           </div>
-          <a className="outline-link" href="/resume.pdf" target="_blank" rel="noreferrer">View full résumé <Download size={16} /></a>
         </section>
 
         <section className="content-section projects-section" id="projects">
@@ -362,7 +365,6 @@ export default function Home() {
           <div className="contact-details">
             <a className="contact-link" href="https://www.linkedin.com/in/sundarkp/" target="_blank" rel="noreferrer"><Linkedin size={18} /> Message me on LinkedIn <ArrowUpRight size={17} /></a>
           </div>
-          <a className="cover-letter-link" href="/cover-letter.pdf" target="_blank" rel="noreferrer">Read my cover letter <ArrowUpRight size={15} /></a>
         </section>
 
         <footer>
