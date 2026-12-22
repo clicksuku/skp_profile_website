@@ -14,6 +14,8 @@ export default function SiteNavigation() {
             <a className="mobile-nav-subitem" href="/creatives?section=general">General</a>
             <a className="mobile-nav-subitem" href="/creatives?section=photos">Photos</a>
           </div>
+          <a href="/#projects">Projects</a>
+          <a href="/#certificates">Certificates</a>
           <a href="/#contact">Contact</a>
         </nav>
       </header>
@@ -29,16 +31,14 @@ export default function SiteNavigation() {
             <span className="rail-label">Explore</span>
             <a href="/#about"><span>01</span> About</a>
             <a href="/#experience"><span>02</span> Experiences</a>
-            <a href="/#projects"><span>03</span> Projects</a>
-            <a href="/#certificates"><span>04</span> Certificates</a>
-            <div className="nav-group">
-              <a href="/creatives"><span>05</span> Creatives</a>
-              <div className="nav-subgroup" aria-label="Creative categories">
-                <a className="nav-subitem" href="/blog">Technical Posts</a>
-                <a className="nav-subitem" href="/creatives?section=general">General</a>
-                <a className="nav-subitem" href="/creatives?section=photos">Photos</a>
-              </div>
+            <a href="/creatives"><span>03</span> Creatives</a>
+            <div className="nav-subgroup">
+              <a className="nav-subitem" href="/blog">Technical Posts</a>
+              <a className="nav-subitem" href="/creatives?section=general">General</a>
+              <a className="nav-subitem" href="/creatives?section=photos">Photos</a>
             </div>
+            <a href="/#projects"><span>04</span> Projects</a>
+            <a href="/#certificates"><span>05</span> Certificates</a>
             <a href="/#contact"><span>06</span> Contact</a>
           </nav>
         </div>

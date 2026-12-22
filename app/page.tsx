@@ -1,17 +1,11 @@
-"use client";
-
 import Image from "next/image";
-import { useState } from "react";
 import {
   Award,
   ArrowUpRight,
   BriefcaseBusiness,
-  ChevronLeft,
-  ChevronRight,
   Download,
   Github,
   Linkedin,
-  Mail,
   MoveUpRight,
   Sparkles,
 } from "lucide-react";
@@ -273,20 +267,6 @@ function SectionHeading({ index, children }: { index: string; children: React.Re
 }
 
 export default function Home() {
-  const [certificateIndex, setCertificateIndex] = useState(0);
-  const visibleCertificates = [
-    certificates[certificateIndex],
-    certificates[(certificateIndex + 1) % certificates.length],
-  ];
-
-  const previousCertificate = () => {
-    setCertificateIndex((current) => (current - 1 + certificates.length) % certificates.length);
-  };
-
-  const nextCertificate = () => {
-    setCertificateIndex((current) => (current + 1) % certificates.length);
-  };
-
   return (
     <main>
       <SiteNavigation />
@@ -342,7 +322,7 @@ export default function Home() {
         </section>
 
         <section className="content-section projects-section" id="projects">
-          <SectionHeading index="03">Selected thinking</SectionHeading>
+          <SectionHeading index="04">Selected thinking</SectionHeading>
           <div className="project-list">
             {projects.map((project) => (
               <a className="project-item" href={project.href} key={project.number} target="_blank" rel="noreferrer">
@@ -354,12 +334,11 @@ export default function Home() {
         </section>
 
         <section className="content-section certificates-section" id="certificates">
-          <SectionHeading index="04">Certificates</SectionHeading>
-          <div className="certificate-carousel" aria-label="Certificates carousel">
-            <div className="certificate-track">
-              {visibleCertificates.map((certificate) => (
+          <SectionHeading index="05">Certificates</SectionHeading>
+          <div className="certificate-grid" aria-label="All certificates">
+            {certificates.map((certificate) => (
                 <article className="certificate-card" key={certificate.number}>
-                  <div className="certificate-card-top"><Award size={25} /><span>{certificate.number} / {certificates.length}</span></div>
+                  <div className="certificate-card-top"><Award size={20} /><span>{certificate.number} / {certificates.length}</span></div>
                   <h3>{certificate.title}</h3>
                   <p className="certificate-issuer">{certificate.issuer}</p>
                   <p>{certificate.description}</p>
@@ -371,37 +350,17 @@ export default function Home() {
                   )}
                   {certificate.href && <a className="certificate-link" href={certificate.href} target="_blank" rel="noreferrer">Open badge wallet <ArrowUpRight size={15} /></a>}
                 </article>
-              ))}
-            </div>
-            <div className="carousel-controls">
-              <div className="carousel-dots" aria-label="Select certificate">
-                {certificates.map((certificate, index) => (
-                  <button className={index === certificateIndex ? "active" : ""} key={certificate.number} onClick={() => setCertificateIndex(index)} aria-label={`Show certificate ${index + 1}`} />
-                ))}
-              </div>
-              <div className="carousel-buttons">
-                <button onClick={previousCertificate} aria-label="Previous certificate"><ChevronLeft size={18} /></button>
-                <button onClick={nextCertificate} aria-label="Next certificate"><ChevronRight size={18} /></button>
-              </div>
-            </div>
+            ))}
           </div>
         </section>
 
         <section className="contact-section" id="contact">
           <div className="contact-spark"><Sparkles size={18} /></div>
-          <p className="eyebrow">05 / Start a conversation</p>
+          <p className="eyebrow">06 / Start a conversation</p>
           <h2>Have a useful<br /><em>problem?</em></h2>
-          <p className="contact-copy">I&apos;m always interested in good questions, ambitious ideas, and teams who care about the details.</p>
+          <p className="contact-copy">For inquiries and opportunities, please reach out through LinkedIn messaging.</p>
           <div className="contact-details">
-            <a className="contact-link" href="mailto:clicksuku@live.com"><Mail size={18} /> clicksuku@live.com <ArrowUpRight size={17} /></a>
-            <a className="contact-link" href="tel:+917397764512"><span className="phone-icon">+91</span> +91 73977 64512 <ArrowUpRight size={17} /></a>
-          </div>
-          <div className="contact-socials">
-            <a href="https://github.com/clicksuku/SundarkpCode" target="_blank" rel="noreferrer"><Github size={16} /> GitHub repository</a>
-            <a href="https://www.linkedin.com/in/sundarkp/" target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn</a>
-            <a href="https://sundarkp.substack.com/" target="_blank" rel="noreferrer"><ArrowUpRight size={16} /> Technical Posts</a>
-            <a href="/creatives"><ArrowUpRight size={16} /> Creatives</a>
-            <a href="https://linktr.ee/sundarkp" target="_blank" rel="noreferrer"><ArrowUpRight size={16} /> Linktree</a>
+            <a className="contact-link" href="https://www.linkedin.com/in/sundarkp/" target="_blank" rel="noreferrer"><Linkedin size={18} /> Message me on LinkedIn <ArrowUpRight size={17} /></a>
           </div>
           <a className="cover-letter-link" href="/cover-letter.pdf" target="_blank" rel="noreferrer">Read my cover letter <ArrowUpRight size={15} /></a>
         </section>
