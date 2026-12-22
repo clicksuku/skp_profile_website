@@ -24,7 +24,7 @@ export default function SiteNavigation() {
         <div className="rail-top">
           <a className="rail-brand" href="/#top" aria-label="Sundara Kumar home">
             <span className="monogram">SK</span>
-            <span className="brand-copy"><strong>Sundara Kumar</strong><small>Portfolio</small></span>
+            <span className="brand-copy"><strong>Sundara Kumar</strong><small>Padmanabhan</small></span>
           </a>
           <span className="rail-line" aria-hidden="true" />
           <nav aria-label="Sections">
