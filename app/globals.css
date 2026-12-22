@@ -40,8 +40,11 @@ h1 span { color: var(--teal); }
 .hero-links a:hover { color: var(--teal); border-color: var(--teal); }
 .text-link, .outline-link, .cover-letter-link { color: var(--teal); font: 12px 'DM Mono', monospace; display: inline-flex; gap: 8px; align-items: center; border-bottom: 1px solid transparent; transition: border-color .2s ease, gap .2s ease; }
 .text-link:hover, .outline-link:hover, .cover-letter-link:hover { border-color: var(--teal); gap: 12px; }
-.scroll-cue { position: absolute; bottom: 54px; left: 0; color: #668687; font: 10px 'DM Mono', monospace; display: flex; align-items: center; gap: 12px; text-transform: uppercase; letter-spacing: 1px; }
+.hero-bottom-links { position: absolute; bottom: 54px; left: 0; display: flex; align-items: center; flex-wrap: wrap; gap: 18px; }
+.scroll-cue { color: #8aa1a3; font: 10px 'DM Mono', monospace; display: flex; align-items: center; gap: 12px; text-transform: uppercase; letter-spacing: 1px; }
 .scroll-cue span { width: 36px; height: 1px; background: var(--teal); }
+.hero-bottom-links > a { color: var(--muted); font: 11px 'DM Mono', monospace; display: inline-flex; align-items: center; gap: 5px; border-bottom: 1px solid transparent; transition: color .2s ease, border-color .2s ease; }
+.hero-bottom-links > a:hover, .hero-bottom-links > a:focus-visible { color: var(--teal); border-color: var(--teal); }
 .content-section { padding: 126px 0; border-top: 1px solid var(--line); }
 .section-heading { display: flex; align-items: center; gap: 17px; margin-bottom: 58px; }
 .section-index { font: 11px 'DM Mono', monospace; color: var(--teal); }

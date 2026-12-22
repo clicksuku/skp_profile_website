@@ -283,7 +283,11 @@ export default function Home() {
           <h1 id="intro-title">Sundara<br /><span>Kumar.</span></h1>
           <p className="hero-summary">Technology leader with 20+ years of experience architecting and scaling platforms across fintech, payments, e-commerce, and enterprise software.</p>
           <a className="text-link" href="#about">A little more about me <MoveUpRight size={16} /></a>
-          <div className="scroll-cue"><span /> Scroll to explore</div>
+          <div className="hero-bottom-links">
+            <div className="scroll-cue"><span /> Scroll to explore</div>
+            <a href="/resume.pdf" target="_blank" rel="noreferrer">View Resume <ArrowUpRight size={14} /></a>
+            <a href="/cover-letter.pdf" target="_blank" rel="noreferrer">View Cover Letter <ArrowUpRight size={14} /></a>
+          </div>
         </section>
 
         <section className="content-section about-section" id="about">
